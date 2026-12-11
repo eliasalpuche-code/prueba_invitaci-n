@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#421c2b">
+<title>XV años de Camila Sofía</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#421c2b;--wine2:#642b40;--gold:#c9a66b;--cream:#fffaf4;--ink:#49353c;--muted:#826d72}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Montserrat, sans-serif}
+.hero{min-height:100svh;position:relative;display:grid;place-items:center;overflow:hidden;padding:30px 18px;background:linear-gradient(120deg,#2c121fdd,#57273be8),url('assets/camila.jpg') center 32%/cover;color:#fffaf4;text-align:center}
+.hero:before{content:"";position:absolute;inset:14px;border:1px solid #d2b47d;pointer-events:none}
+.hero:after{content:"";position:absolute;width:280px;height:280px;border:1px solid #c9a66b66;border-radius:50%;top:-170px;right:-100px}
+.hero-content{position:relative;z-index:1;max-width:720px;padding:55px 22px}
+.eyebrow,.kicker{font-size:.68rem;letter-spacing:.3em;text-transform:uppercase}
+.eyebrow{color:#e6cfaa}
+.script{font:clamp(4rem,14vw,8rem)/.95 "Great Vibes",cursive;color:#f3dfbd;margin:22px 0 5px;text-shadow:0 3px 20px #180b10}
+.subtitle{font:500 clamp(1.2rem,4vw,1.8rem) "Cormorant Garamond",serif;letter-spacing:.25em;text-transform:uppercase}
+.ornament{display:flex;align-items:center;justify-content:center;gap:12px;margin:25px auto;color:var(--gold)}
+.ornament:before,.ornament:after{content:"";width:65px;height:1px;background:var(--gold)}
+.hero-date{font:500 1.1rem "Cormorant Garamond",serif;letter-spacing:.18em}
+.hero-note{font-size:.85rem;line-height:1.9;color:#f3e8e4;max-width:480px;margin:22px auto}
+.btn{display:inline-block;border:1px solid var(--gold);padding:13px 22px;color:inherit;text-decoration:none;text-transform:uppercase;letter-spacing:.14em;font-size:.67rem;transition:.25s;margin-top:12px}
+.btn:hover{background:var(--gold);color:#2d1720}
+section{padding:76px 20px;text-align:center}.inner{max-width:900px;margin:auto}
+.kicker{color:#a77b65}.kicker.light{color:#dfc394}
+h2{font:500 clamp(2.3rem,7vw,3.6rem) "Cormorant Garamond",serif;color:var(--wine);margin:12px 0}
+.copy{max-width:650px;margin:18px auto;color:var(--muted);font-size:.9rem;line-height:2}
+.parents{font:500 1.3rem "Cormorant Garamond",serif;color:var(--wine);line-height:1.7;margin:26px 0}
+.count-section{background:#f3e9e6}
+.countdown{display:flex;justify-content:center;gap:clamp(14px,4vw,40px);flex-wrap:wrap;margin:32px auto 0}
+.unit{min-width:72px}.unit strong{display:block;font:500 clamp(2.2rem,7vw,3.5rem) "Cormorant Garamond",serif;color:var(--wine)}
+.unit span{font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:#9b7a7e}
+.event-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:34px}
+.event{background:#fffdf9;border:1px solid #ddc9a6;padding:30px 20px}
+.event .icon{color:var(--gold);font-size:1.6rem}.event h3{font:500 1.9rem "Cormorant Garamond",serif;color:var(--wine);margin:10px 0}
+.event p{font-size:.82rem;line-height:1.9;color:var(--muted)}
+.gold-band{background:linear-gradient(135deg,var(--wine),var(--wine2));color:#fffaf4}
+.gold-band h2{color:#f3dfbd}.gold-band .copy{color:#f0dfe2}
+.names{font:500 1.2rem "Cormorant Garamond",serif;line-height:1.9;color:#f4e5d0}
+.photo-wrap{max-width:380px;margin:28px auto 0;padding:9px;border:1px solid var(--gold);background:white;box-shadow:0 15px 45px #3c1b291a}
+.photo-wrap img{display:block;width:100%;max-height:520px;object-fit:cover;object-position:center 25%}
+.rsvp{background:#f3e9e6}.rsvp h2{margin-bottom:8px}
+footer{text-align:center;padding:26px 15px;background:#2e1420;color:#d9c4a4;font-size:.65rem;letter-spacing:.16em}
+@media(max-width:640px){.event-grid{grid-template-columns:1fr}.hero{background-position:57% center}.hero-content{padding:42px 16px}.photo-wrap{max-width:310px}}
+</style>
+</head>
+<body>
+<header class="hero">
+ <div class="hero-content">
+  <div class="eyebrow">Una noche mágica · Una historia que comienza</div>
+  <div class="script">Camila Sofía</div>
+  <div class="subtitle">Mis quince años</div>
+  <div class="ornament">✧</div>
+  <div class="hero-date">SÁBADO · 26 DE DICIEMBRE · 2026</div>
+  <p class="hero-note">Con la bendición de Dios y el amor de mi familia, quiero compartir contigo la alegría de celebrar este momento tan especial.</p>
+  <a class="btn" href="#invitacion">Abrir invitación</a>
+ </div>
+</header>
+
+<section id="invitacion">
+ <div class="inner">
+  <div class="kicker">Con cariño para ti</div>
+  <h2>¡Te espero para celebrar!</h2>
+  <p class="copy">Hay momentos que se convierten en recuerdos para toda la vida. Me haría muy feliz que me acompañaras en esta noche llena de ilusión, amor y alegría.</p>
+  <div class="parents">Con mis padres<br>Salvador Alpuche<br>&amp; Albertina Sanchez</div>
+  <div class="kicker">Y mis padrinos</div>
+  <div class="names" style="color:var(--wine)">Jose Luis Alpuche<br>&amp; Lisandro Martinez</div>
+ </div>
+</section>
+
+<section class="count-section">
+ <div class="inner">
+  <div class="kicker">La cuenta regresiva ha comenzado</div>
+  <h2>Nos vemos muy pronto</h2>
+  <div class="countdown">
+   <div class="unit"><strong id="days">--</strong><span>Días</span></div>
+   <div class="unit"><strong id="hours">--</strong><span>Horas</span></div>
+   <div class="unit"><strong id="minutes">--</strong><span>Minutos</span></div>
+   <div class="unit"><strong id="seconds">--</strong><span>Segundos</span></div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="inner">
+  <div class="kicker">Acompáñame en este día</div>
+  <h2>Detalles del evento</h2>
+  <div class="event-grid">
+   <article class="event">
+    <div class="icon">✧</div><h3>Ceremonia religiosa</h3>
+    <p><strong>Iglesia Adventista Paso Limón</strong><br>26 de diciembre de 2026<br>7:00 de la noche<br>Calle Pensamiento s/n, frente al kínder,<br>Paso de Limón.</p>
+    <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Iglesia+Adventista+Paso+Limon">Cómo llegar</a>
+   </article>
+   <article class="event">
+    <div class="icon">❦</div><h3>Recepción</h3>
+    <p><strong>Salón Cuquita</strong><br>26 de diciembre de 2026<br>8:00 de la noche<br>Calle Mastuerzo esquina con Margaritas,<br>sin número.</p>
+    <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Salon+Cuquita+Calle+Mastuerzo+esquina+Margaritas+Paso+Limon">Cómo llegar</a>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="gold-band">
+ <div class="inner">
+  <div class="kicker light">Un recuerdo para siempre</div>
+  <h2>Camila Sofía</h2>
+  <p class="copy">Gracias por formar parte de mi historia y acompañarme en esta celebración tan importante.</p>
+  <div class="photo-wrap"><img src="assets/camila.jpg" alt="Fotografía de Camila Sofía"></div>
+ </div>
+</section>
+
+<section class="rsvp">
+ <div class="inner">
+  <div class="kicker">Tu compañía es muy importante</div>
+  <h2>¿Me acompañas?</h2>
+  <p class="copy">Confirma tu asistencia antes del <strong>24 de diciembre de 2026</strong>. ¡Te espero!</p>
+  <a class="btn" href="https://wa.me/525587086332?text=Hola%2C%20confirmo%20mi%20asistencia%20a%20los%20XV%20a%C3%B1os%20de%20Camila%20Sof%C3%ADa." target="_blank" rel="noopener">Confirmar por WhatsApp</a>
+ </div>
+</section>
+<footer>CON TODO MI CARIÑO · XV AÑOS DE CAMILA SOFÍA · 2026</footer>
+
+<script>
+const eventDate = new Date("2026-12-26T19:00:00-06:00").getTime();
+function tick(){
+ const left=eventDate-Date.now();
+ const ids=["days","hours","minutes","seconds"];
+ if(left<=0){ids.forEach(id=>document.getElementById(id).textContent="00");return;}
+ const vals=[Math.floor(left/86400000),Math.floor(left%86400000/3600000),Math.floor(left%3600000/60000),Math.floor(left%60000/1000)];
+ ids.forEach((id,i)=>document.getElementById(id).textContent=String(vals[i]).padStart(2,"0"));
+}
+tick();setInterval(tick,1000);
+</script>
+</body>
+</html>
